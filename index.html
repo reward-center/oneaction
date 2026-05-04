@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamMax VIP - Nonton Film & Drama HD Gratis</title>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-F3LEC2EK4M');
+    </script>
+
+    <style>
+        :root {
+            --primary-color: #e50914;
+            --bg-dark: #0f1014;
+            --card-bg: #1a1c22;
+            --text-main: #ffffff;
+            --text-dim: #b3b3b3;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .navbar {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, transparent 100%);
+            padding: 20px 5%;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--primary-color);
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            height: 60vh;
+            background: linear-gradient(to bottom, rgba(15,16,20,0) 0%, rgba(15,16,20,1) 100%), 
+                        url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding: 0 5% 50px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px 5%;
+        }
+
+        .article-content {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1, h2 { color: var(--text-main); }
+        p { color: var(--text-dim); font-size: 1.1rem; margin-bottom: 25px; }
+
+        .btn {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 30px auto;
+            padding: 18px 30px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: #00c853;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 200, 83, 0.4);
+        }
+
+        .btn:hover { transform: scale(1.05); }
+
+        .genre-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-right: 10px;
+            font-size: 0.8rem;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">StreamMax</div>
+</nav>
+
+<header class="hero">
+    <div>
+        <span class="genre-badge">Action</span>
+        <span class="genre-badge">Drama</span>
+        <span class="genre-badge">Horror</span>
+        <h1 id="main-title">Eksplorasi Sinema Tanpa Batas</h1>
+    </div>
+</header>
+
+<div class="container">
+    <div class="article-content">
+        <div id="article-body">
+            <!-- Konten bahasa akan dimuat di sini -->
+            <p>Loading content...</p>
+        </div>
+
+        <!-- Tombol Tengah -->
+        <a href="https://omg10.com/4/10789659" class="btn btn-primary" id="btn-mid">Akses Gratis 3 Hari</a>
+
+        <div id="article-footer">
+            <!-- Lanjutan artikel -->
+        </div>
+
+        <!-- Tombol Bawah -->
+        <a href="https://checkmyapp.store/cl/i/271x3k" class="btn btn-secondary" id="btn-bottom">Gratis Akses Tanpa Batas 4K Kualitas</a>
+    </div>
+</div>
+
+<script>
+    // Database bahasa sederhana
+    const content = {
+        'id': {
+            title: "Nikmati Film Terlaris Tahun Ini",
+            p1: "Selamat datang di platform streaming generasi terbaru. Di sini kami menyajikan berbagai koleksi film mulai dari drama yang menyentuh hati, aksi yang memacu adrenalin, hingga horor yang mencekam. Semua tersedia dalam kualitas ultra-HD untuk memberikan pengalaman menonton bioskop langsung dari perangkat Anda.",
+            p2: "Industri perfilman global terus berkembang dengan teknologi CGI dan narasi yang semakin kompleks. Kami memahami kebutuhan penonton akan akses cepat dan kualitas gambar yang jernih tanpa buffering.",
+            p3: "Jangan lewatkan kesempatan eksklusif minggu ini. Dapatkan akses ke seluruh database kami secara cuma-cuma melalui penawaran di bawah ini.",
+            midBtn: "Dapatkan Akses Gratis 3 Hari Sekarang",
+            bottomBtn: "Gratis Akses Tanpa Batas 4K Kualitas"
+        },
+        'en': {
+            title: "Enjoy This Year's Blockbuster Movies",
+            p1: "Welcome to the next generation of streaming. We offer a wide collection of films, from heartwarming dramas and adrenaline-pumping action to chilling horror. Everything is available in ultra-HD quality for a cinematic experience.",
+            p2: "The global film industry continues to evolve with CGI technology and increasingly complex narratives. We understand the need for fast access and clear image quality without buffering.",
+            p3: "Don't miss this week's exclusive opportunity. Get access to our entire database for free through the offer below.",
+            midBtn: "Get 3 Days Free Access Now",
+            bottomBtn: "Free Unlimited 4K Quality Access"
+        }
+        // Tambahkan bahasa lain (fr, de, es) sesuai pola di atas
+    };
+
+    function setLanguage() {
+        // Deteksi bahasa browser
+        const lang = navigator.language || navigator.userLanguage;
+        const shortLang = lang.split('-')[0];
+        
+        // Default ke Inggris jika bahasa tidak tersedia
+        const data = content[shortLang] || content['en'];
+
+        document.getElementById('main-title').innerText = data.title;
+        document.getElementById('article-body').innerHTML = `<p>${data.p1}</p><p>${data.p2}</p>`;
+        document.getElementById('article-footer').innerHTML = `<p>${data.p3}</p>`;
+        document.getElementById('btn-mid').innerText = data.midBtn;
+        document.getElementById('btn-bottom').innerText = data.bottomBtn;
+    }
+
+    window.onload = setLanguage;
+</script>
+
+</body>
+</html>
